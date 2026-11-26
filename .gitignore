@@ -1,0 +1,38 @@
+
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Compilacion
+dist/
+dist-ssr/
+
+# Credenciales privadas
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Credenciales Google y SAP
+google-credentials.json
+**/google-credentials.json
+*credentials*.json
+*.pem
+*.key
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Configuracion local
+.vscode/
+.idea/
+# Backend privado
+/backend/
+
+# Archivos ejecutables locales
+*.exe
